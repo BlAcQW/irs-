@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alecyber delivers cyber intelligence, incident response, and digital investigations for enterprises, law firms, and government agencies." />
+  <title>Alecyber — Cyber Intelligence &amp; Digital Investigations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top alert bar -->
+  <div class="alert-bar">
+    <div class="container">
+      <span class="alert-dot" aria-hidden="true"></span>
+      <span>Beware of impostors claiming to be Alecyber. <a href="#contact">Verify credentials here</a>.</span>
+    </div>
+  </div>
+
+  <!-- Nav -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="#" class="logo" aria-label="Alecyber home">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 2 L28 8 V18 C28 24 22 29 16 30 C10 29 4 24 4 18 V8 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M11 16 L15 20 L22 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">ALE<span>CYBER</span></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <ul>
+          <li class="has-dropdown">
+            <a href="#about">About <span class="caret">▾</span></a>
+            <ul class="dropdown">
+              <li><a href="#about">Who We Are</a></li>
+              <li><a href="#approach">Our Approach</a></li>
+              <li><a href="#offices">Offices</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="#services">Services <span class="caret">▾</span></a>
+            <ul class="dropdown">
+              <li><a href="#services">Threat Intelligence</a></li>
+              <li><a href="#services">Incident Response</a></li>
+              <li><a href="#services">Digital Forensics</a></li>
+              <li><a href="#services">Penetration Testing</a></li>
+              <li><a href="#services">Cyber Investigations</a></li>
+              <li><a href="#services">Compliance &amp; Advisory</a></li>
+            </ul>
+          </li>
+          <li><a href="#portal">Client Portal</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="btn btn-primary nav-cta">Speak with an Expert</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-vignette" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <div class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        Cyber Intelligence &amp; Digital Investigations
+      </div>
+      <h1 class="hero-title">
+        Intelligence that moves<br/>
+        <span class="accent-text">at the speed of the threat.</span>
+      </h1>
+      <p class="hero-sub">
+        Alecyber helps enterprises, law firms, and government agencies investigate cyber incidents,
+        trace digital assets, and recover from compromise — with evidence that stands up in court.
+      </p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-primary">Speak with an Expert
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#services" class="btn btn-ghost">Explore Services</a>
+      </div>
+
+      <div class="hero-stats">
+        <div><strong>12+</strong><span>Years in cyber ops</span></div>
+        <div><strong>40+</strong><span>Jurisdictions supported</span></div>
+        <div><strong>24/7</strong><span>Incident response</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> What We Do</div>
+        <h2>End-to-end cyber defense<br/>and investigative capabilities.</h2>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l9 4v6c0 5-3.5 9-9 10-5.5-1-9-5-9-10V6l9-4z" stroke="currentColor" stroke-width="1.5"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Threat Intelligence</h3>
+          <p>Actionable adversary intel from the deep, dark, and surface web — mapped to your threat model and delivered on the timeline you need.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 12h4l3-9 4 18 3-9h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Incident Response</h3>
+          <p>24/7 containment, eradication, and recovery. We arrive fast, stop the bleeding, and restore operations with chain-of-custody preserved.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M20 20l-4-4M9 11h4M11 9v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Digital Forensics</h3>
+          <p>Court-admissible analysis of endpoints, cloud, mobile, and network artifacts. Clear reports for executives, regulators, and counsel.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="19" cy="17" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Penetration Testing</h3>
+          <p>Adversary emulation across web, cloud, API, and internal networks — tied to real business impact, not just CVE counts.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3c3 3 6 7 6 11a6 6 0 11-12 0c0-4 3-8 6-11z" stroke="currentColor" stroke-width="1.5"/><path d="M9 14a3 3 0 006 0" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Cyber Investigations</h3>
+          <p>Fraud, insider threats, BEC, and crypto asset tracing. We follow the evidence across chains, borders, and platforms.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M9 9h6M9 13h6M9 17h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Compliance &amp; Advisory</h3>
+          <p>SOC 2, ISO 27001, NIST, and sector-specific programs. We help you pass audits and build security that actually works.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Credentials / logo wall -->
+  <section class="credentials">
+    <div class="container">
+      <p class="credentials-label">Trusted by security leaders. Backed by certified operators.</p>
+      <div class="credentials-row">
+        <div class="cred-badge">ISO 27001</div>
+        <div class="cred-badge">SOC 2 Type II</div>
+        <div class="cred-badge">GIAC GCFA</div>
+        <div class="cred-badge">OSCP</div>
+        <div class="cred-badge">CISSP</div>
+        <div class="cred-badge">CFE</div>
+        <div class="cred-badge">EnCE</div>
+        <div class="cred-badge">CEH</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div>
+        <div class="eyebrow"><span class="eyebrow-dot"></span> Who We Are</div>
+        <h2>Former operators. Forensic discipline.<br/>No noise.</h2>
+        <p>
+          Alecyber was founded by cyber operators from national intelligence, federal law enforcement, and
+          enterprise security backgrounds. Our team has investigated nation-state intrusions, ransomware
+          operations, and nine-figure fraud cases — and we bring that same rigor to every engagement.
+        </p>
+        <p>
+          We work alongside your internal security team, outside counsel, and regulators. Our deliverables
+          are built to hold up under scrutiny: tribunals, boards, and insurers all included.
+        </p>
+        <a href="#contact" class="btn btn-ghost">Order an Intelligence Report
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="about-visual">
+        <div class="visual-card">
+          <div class="visual-header">
+            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            <span class="visual-title">incident-brief.alecyber</span>
+          </div>
+          <pre class="visual-body"><span class="c-dim">$ </span><span class="c-key">alecyber</span> trace --case AC-24-0918
+<span class="c-dim">[+]</span> Collecting endpoint artifacts…
+<span class="c-dim">[+]</span> Correlating network beacons…
+<span class="c-dim">[+]</span> Mapping C2 infrastructure…
+<span class="c-ok">[OK]</span> 3 adversary clusters identified
+<span class="c-ok">[OK]</span> Asset movement traced across 4 chains
+<span class="c-dim">[+]</span> Generating court-ready report…
+<span class="c-ok">[DONE]</span> Brief exported to counsel
+</pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Approach -->
+  <section class="approach section" id="approach">
+    <div class="container">
+      <div class="section-head center">
+        <div class="eyebrow center"><span class="eyebrow-dot"></span> Our Approach</div>
+        <h2>A disciplined intelligence cycle<br/>applied to every engagement.</h2>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">01</span>
+          <h4>Scope</h4>
+          <p>We define the mission, stakeholders, and legal boundaries in writing before touching a single system.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">02</span>
+          <h4>Collect</h4>
+          <p>Evidence is acquired forensically with chain-of-custody preserved for regulatory and legal use.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">03</span>
+          <h4>Analyze</h4>
+          <p>Multi-source analysis: endpoint, network, cloud, OSINT, HUMINT, and financial — correlated into a single picture.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">04</span>
+          <h4>Deliver</h4>
+          <p>Clear briefings and reports written for executives, counsel, and regulators — not just engineers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offices -->
+  <section class="offices section" id="offices">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> Where We Operate</div>
+        <h2>Global reach, local presence.</h2>
+      </div>
+
+      <div class="office-grid">
+        <article class="office-card">
+          <div class="office-coords">34.0522° N · 118.2437° W</div>
+          <h3>Los Angeles</h3>
+          <p>Headquarters<br/>Downtown LA, CA</p>
+          <a href="#contact">Get in touch →</a>
+        </article>
+        <article class="office-card">
+          <div class="office-coords">38.9072° N · 77.0369° W</div>
+          <h3>Washington, DC</h3>
+          <p>Government &amp; Federal<br/>K Street NW</p>
+          <a href="#contact">Get in touch →</a>
+        </article>
+        <article class="office-card">
+          <div class="office-coords">51.5074° N · 0.1278° W</div>
+          <h3>London</h3>
+          <p>EMEA Operations<br/>Canary Wharf</p>
+          <a href="#contact">Get in touch →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq section" id="faq">
+    <div class="container faq-grid">
+      <div>
+        <div class="eyebrow"><span class="eyebrow-dot"></span> FAQ</div>
+        <h2>Answers to the questions we hear most.</h2>
+        <p class="muted">Don't see your question? <a href="#contact">Reach our team.</a></p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>How quickly can Alecyber respond to an active incident?</summary>
+          <p>Our incident response team operates 24/7. Retainer clients are engaged within one hour; non-retainer clients typically within four hours of signed authorization.</p>
+        </details>
+        <details>
+          <summary>Do you work with external counsel under privilege?</summary>
+          <p>Yes. The majority of our investigative engagements are run under attorney-client privilege and attorney work product, with counsel directing the engagement.</p>
+        </details>
+        <details>
+          <summary>Can your reports be used in court?</summary>
+          <p>Yes. Our forensic and investigative reports are prepared to evidentiary standards, and our examiners have testified as expert witnesses in federal and state matters.</p>
+        </details>
+        <details>
+          <summary>Do you trace cryptocurrency across chains?</summary>
+          <p>We trace assets across major chains and exchanges, map counterparties, and coordinate with law enforcement and exchanges on lawful recovery actions.</p>
+        </details>
+        <details>
+          <summary>How do we start?</summary>
+          <p>Reach out through the contact form or call our 24/7 line. We'll scope a confidential conversation and send a mutual NDA within the hour.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section class="cta-band" id="contact">
+    <div class="container cta-inner">
+      <div>
+        <h2>Under active threat — or planning for the one coming?</h2>
+        <p>Talk to an Alecyber expert. Confidential, no obligation.</p>
+      </div>
+      <a href="mailto:contact@alecyber.example" class="btn btn-primary btn-lg">Book an Appointment
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16 2 L28 8 V18 C28 24 22 29 16 30 C10 29 4 24 4 18 V8 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M11 16 L15 20 L22 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="logo-text">ALE<span>CYBER</span></span>
+        </a>
+        <p class="footer-tag">Cyber intelligence. Digital investigations. Evidence-grade work.</p>
+      </div>
+
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">Threat Intelligence</a></li>
+          <li><a href="#services">Incident Response</a></li>
+          <li><a href="#services">Digital Forensics</a></li>
+          <li><a href="#services">Penetration Testing</a></li>
+          <li><a href="#services">Cyber Investigations</a></li>
+          <li><a href="#services">Compliance &amp; Advisory</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#approach">Approach</a></li>
+          <li><a href="#offices">Offices</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Contact</h5>
+        <ul class="contact-list">
+          <li>24/7 Incident Line<br/><strong>+1 (555) 010-ALECYBER</strong></li>
+          <li>contact@alecyber.example</li>
+          <li>Downtown LA · Washington DC · London</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <small>&copy; <span id="year"></span> Alecyber, Inc. All rights reserved.</small>
+        <small><a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Responsible Disclosure</a></small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

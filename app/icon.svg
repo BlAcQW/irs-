@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <polygon points="24,3 42,13.5 42,34.5 24,45 6,34.5 6,13.5"
+           fill="url(#g)" stroke="#60a5fa" stroke-width="1.8"/>
+  <line x1="24" y1="3" x2="24" y2="8" stroke="#93c5fd" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="24" y="32" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-weight="900" font-size="20" letter-spacing="0.5" fill="#ffffff">IR</text>
+</svg>
