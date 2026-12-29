@@ -7,7 +7,10 @@ export default function ConsultationBand() {
             Need help reviewing a case or understanding which investigative service applies
             to your situation?
           </p>
-          <a href="#contact" className="btn btn-white-pill">
+          <a
+            href="mailto:Cwinkel@intelligencerecoveryservice.com?subject=Free%20Consultation%20Request"
+            className="btn btn-white-pill"
+          >
             Schedule a Free Consultation
           </a>
         </div>

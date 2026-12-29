@@ -94,7 +94,10 @@ export default function Header() {
             </ul>
           </nav>
 
-          <a href="#contact" className="btn btn-primary nav-cta">
+          <a
+            href="mailto:Cwinkel@intelligencerecoveryservice.com?subject=Speak%20with%20an%20Expert"
+            className="btn btn-primary nav-cta"
+          >
             Speak with an Expert
           </a>
 
@@ -197,7 +200,11 @@ export default function Header() {
               </nav>
 
               <div className="drawer-foot">
-                <a href="#contact" className="btn btn-primary btn-lg" onClick={closeAll}>
+                <a
+                  href="mailto:Cwinkel@intelligencerecoveryservice.com?subject=Speak%20with%20an%20Expert"
+                  className="btn btn-primary btn-lg"
+                  onClick={closeAll}
+                >
                   Speak with an Expert
                 </a>
                 <p className="drawer-contact">

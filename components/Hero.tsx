@@ -25,7 +25,7 @@ export default function Hero() {
           Cyber Intelligence &amp; Digital Investigations
         </motion.h1>
         <motion.div className="hero-ctas" {...fade(0.3)}>
-          <a href="#contact" className="btn btn-primary btn-lg">
+          <a href="mailto:Cwinkel@intelligencerecoveryservice.com?subject=Speak%20with%20an%20Expert" className="btn btn-primary btn-lg">
             Speak with an Expert <ArrowIcon />
           </a>
         </motion.div>

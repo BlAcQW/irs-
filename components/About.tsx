@@ -24,7 +24,7 @@ export default function About() {
             Reports are prepared by investigators with backgrounds in national intelligence
             and federal law enforcement, and delivered under NDA to counsel and principals.
           </p>
-          <a href="#contact" className="btn btn-outline-on-dark">
+          <a href="mailto:Cwinkel@intelligencerecoveryservice.com?subject=Asset%20Tracing%20Report%20Inquiry" className="btn btn-outline-on-dark">
             Order an Asset Tracing Report <ArrowIcon />
           </a>
         </MotionReveal>

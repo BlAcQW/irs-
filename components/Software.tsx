@@ -17,7 +17,7 @@ export default function Software() {
             designed by ex-law-enforcement and intelligence professionals — purpose-built for
             the field and tuned for the most effective evidence gathering.
           </p>
-          <a href="#contact" className="btn btn-primary btn-lg">
+          <a href="mailto:Cwinkel@intelligencerecoveryservice.com?subject=Investigation%20Management%20%E2%80%94%20Speak%20to%20an%20Expert" className="btn btn-primary btn-lg">
             Speak to an Expert <ArrowIcon />
           </a>
         </MotionReveal>
