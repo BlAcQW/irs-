@@ -29,7 +29,7 @@ const ITEMS = [
   },
   {
     q: "How can I verify this is the real Intelligence Recovery Service website?",
-    a: "Our official domain is ir-service.example (placeholder). We never ask for upfront crypto transfers or recovery fees paid in cryptocurrency. If someone claims to be Intelligence Recovery Service and requests either, it is an impostor.",
+    a: "Our official domain is intelligencerecoveryservice.com. We never ask for upfront crypto transfers or recovery fees paid in cryptocurrency. If someone claims to be Intelligence Recovery Service and requests either, it is an impostor.",
   },
   {
     q: "Do you work with external counsel under privilege?",

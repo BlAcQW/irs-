@@ -27,8 +27,8 @@ export default function ContactGetStarted() {
                 </li>
               ))}
             </ul>
-            <a className="combined-email" href="mailto:inquiries@ir-service.example">
-              inquiries@ir-service.example
+            <a className="combined-email" href="mailto:Cwinkel@intelligencerecoveryservice.com">
+              Cwinkel@intelligencerecoveryservice.com
             </a>
             <address className="combined-address">
               <strong>
@@ -46,7 +46,7 @@ export default function ContactGetStarted() {
             <div className="combined-right-inner">
               <h2>Get Started</h2>
               <p>We look forward to your business</p>
-              <a href="mailto:contact@ir-service.example" className="btn btn-dark-pill">
+              <a href="mailto:Cwinkel@intelligencerecoveryservice.com" className="btn btn-dark-pill">
                 Book Appointment
               </a>
             </div>

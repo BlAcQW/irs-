@@ -45,7 +45,7 @@ export default function Footer() {
               <br />
               <strong>+1 (555) 010-0911</strong>
             </li>
-            <li>contact@ir-service.example</li>
+            <li><a href="mailto:Cwinkel@intelligencerecoveryservice.com">Cwinkel@intelligencerecoveryservice.com</a></li>
             <li>Los Angeles · Washington DC · London</li>
           </ul>
         </div>
