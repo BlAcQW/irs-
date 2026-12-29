@@ -43,7 +43,7 @@ export default function Footer() {
             <li>
               24/7 Incident Line
               <br />
-              <strong>+1 (555) 010-0911</strong>
+              <a href="tel:+16123801116"><strong>+1 (612) 380-1116</strong></a>
             </li>
             <li><a href="mailto:Cwinkel@intelligencerecoveryservice.com">Cwinkel@intelligencerecoveryservice.com</a></li>
             <li>Los Angeles · Washington DC · London</li>

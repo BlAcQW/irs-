@@ -1,5 +1,5 @@
 const PHONES = [
-  { label: "US", value: "(202) 010-0100" },
+  { label: "US", value: "+1 (612) 380-1116" },
   { label: "Denmark", value: "+45 89 88 01 00" },
   { label: "Australia", value: "+61 2 8880 0100" },
   { label: "Israel", value: "+972 3 720 0100" },
